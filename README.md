@@ -237,3 +237,8 @@ Há testes de geometria, estados, entradas, arquivos e regressões, além de inf
 
 </details>
 
+
+
+## Direitos autorais e atribuição
+
+© 2026–2027 Luigi Scofano de Araujo, quanto aos materiais originais de sua titularidade. A [licença MIT](LICENSE) permanece inalterada, com os avisos exigidos pelo seu texto. Veja o [escopo de direitos, créditos e procedência](COPYRIGHT.md). Direitos e licenças de terceiros, permissões anteriores e exceções legais continuam respeitados. Não há alegação de registro de marca.
